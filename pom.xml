@@ -42,12 +42,13 @@
         </plugins>
     </build>
 
-    <distributionManagement>
-        <repository>
-            <id>nexus-releases</id>
-            <name>Nexus Releases</name>
-            <url>http://50.17.162.188:8081/repository/maven-java-packages/</url>
-        </repository>
+   <distributionManagement>
+    <repository>
+        <id>nexus-releases</id>
+        <name>Nexus Releases</name>
+        <url>http://50.17.162.188:8081/repository/maven-java-packages/</url>
+    </repository>
+</distributionManagement>
 
         <snapshotRepository>
             <id>nexus-snapshots</id>
