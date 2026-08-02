@@ -46,7 +46,7 @@
         <repository>
             <id>nexus-releases</id>
             <name>Nexus Releases</name>
-            <url>http://100.30.194.250:8081/repository/java-releases/</url>
+            <url>http://3.92.238.35:8081/repository/maven-releases/</url>
         </repository>
 
         <snapshotRepository>
